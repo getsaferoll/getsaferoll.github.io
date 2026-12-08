@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connect to SafeRoll</title>
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<!-- Opened when someone scans the computer's QR code with the iPhone Camera.
+     If SafeRoll is installed, iOS opens the app instead and this page is never seen. -->
+<main class="narrow">
+  <img src="/icon.png" alt="" class="logo">
+  <h1>Connect this iPhone</h1>
+  <p>SafeRoll backs up your iPhone's photos to your own computer at home.</p>
+  <a id="open" class="btn" href="#">Open in SafeRoll</a>
+  <p class="muted">Don't have the app yet?</p>
+  <a class="btn ghost" href="https://apps.apple.com/app/saferoll/id0000000000">Get SafeRoll on the App Store</a>
+  <p class="muted small">After installing, open SafeRoll and scan the code on your computer again.</p>
+</main>
+<script>
+  // Same details as the QR code, handed to the app's own link
+  document.getElementById('open').href = 'saferoll://pair' + location.search;
+</script>
+</body>
+</html>

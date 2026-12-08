@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["TEAMID.com.saferoll.app"],
+        "components": [
+          { "/": "/pair*", "comment": "QR code on the computer: opens the SafeRoll app to connect" }
+        ]
+      }
+    ]
+  }
+}
